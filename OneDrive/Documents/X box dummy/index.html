@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xbox Nexus | Elite Gaming Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <span class="logo-icon">X</span>
+            <div>
+                <p class="logo-title">Xbox Nexus</p>
+                <p class="logo-tagline">Elite Gaming Gear</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#hero">Home</a>
+            <a href="#consoles">Consoles</a>
+            <a href="#bundles">Bundles</a>
+            <a href="#accessories">Accessories</a>
+            <a href="#faq">Support</a>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-btn" aria-label="Search">
+                <span class="material-symbol">search</span>
+            </button>
+            <button class="icon-btn" aria-label="Cart">
+                <span class="material-symbol">shopping_cart</span>
+                <span class="badge" id="cart-count">0</span>
+            </button>
+            <button id="theme-toggle" class="pill-btn">Light Mode</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Next-gen power</p>
+                <h1>Elevate every session with the Xbox Nexus series</h1>
+                <p class="lede">
+                    Curated consoles, immersive accessories, and all-access bundles so you can jump into blockbusters
+                    faster than ever.
+                </p>
+                <div class="hero-actions">
+                    <button class="primary-btn">Shop Series X</button>
+                    <button class="ghost-btn">Watch Demo</button>
+                </div>
+                <ul class="hero-metrics">
+                    <li>
+                        <p class="metric-label">Delivery</p>
+                        <p class="metric-value">48h express</p>
+                    </li>
+                    <li>
+                        <p class="metric-label">Warranty</p>
+                        <p class="metric-value">3 years</p>
+                    </li>
+                    <li>
+                        <p class="metric-label">Rating</p>
+                        <p class="metric-value">4.9/5</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="hero-showcase">
+                <div class="console-card">
+                    <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80"
+                        alt="Xbox Series X console">
+                    <div>
+                        <p>Xbox Series X</p>
+                        <small>1TB SSD · 4K · 120 FPS</small>
+                    </div>
+                </div>
+                <div class="hero-highlight">
+                    <p>Exclusive Drop</p>
+                    <h3>Halo Infinite Collector Bundle</h3>
+                    <p>Includes limited-edition console skin, SteelSeries headset, and early-access credits.</p>
+                    <button class="pill-btn secondary">Pre-order</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="pillars">
+            <article>
+                <h3>Authentic inventory</h3>
+                <p>Microsoft-authorized stock with real-time availability across premium retailers.</p>
+            </article>
+            <article>
+                <h3>Pro support</h3>
+                <p>Concierge onboarding, calibration tips, and 24/7 live chat for gamers by gamers.</p>
+            </article>
+            <article>
+                <h3>Bundle savings</h3>
+                <p>Save up to 28% when you combine consoles with Game Pass Ultimate and elite accessories.</p>
+            </article>
+        </section>
+
+        <section id="consoles" class="catalog">
+            <header>
+                <div>
+                    <p class="eyebrow">Featured consoles</p>
+                    <h2>Pick your perfect powerhouse</h2>
+                </div>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pro">Pro tier</button>
+                    <button class="filter-btn" data-filter="compact">Compact</button>
+                    <button class="filter-btn" data-filter="limited">Limited</button>
+                </div>
+            </header>
+            <div class="product-grid" id="product-grid">
+                <!-- Cards populated via JS -->
+            </div>
+        </section>
+
+        <section id="bundles" class="bundles">
+            <p class="eyebrow">Ready-to-play kits</p>
+            <h2>Stacks that hit harder</h2>
+            <div class="bundle-grid">
+                <article class="bundle-card">
+                    <div class="bundle-tag">Streamer kit</div>
+                    <h3>No-Lag Creator Combo</h3>
+                    <ul>
+                        <li>Xbox Series X + Game Pass Ultimate 12M</li>
+                        <li>Elgato HD60 X capture card</li>
+                        <li>Bang & Olufsen Portal headset</li>
+                    </ul>
+                    <p class="bundle-price">$1,099 <span>Save $180</span></p>
+                    <button class="primary-btn">Add bundle</button>
+                </article>
+                <article class="bundle-card">
+                    <div class="bundle-tag">Family pack</div>
+                    <h3>Game Night Essentials</h3>
+                    <ul>
+                        <li>Xbox Series S Carbon Black</li>
+                        <li>4x Velocity controllers</li>
+                        <li>3 months Game Pass Friends & Family</li>
+                    </ul>
+                    <p class="bundle-price">$699 <span>Save $120</span></p>
+                    <button class="primary-btn">Add bundle</button>
+                </article>
+                <article class="bundle-card">
+                    <div class="bundle-tag">Collector</div>
+                    <h3>Vault Edition Vault</h3>
+                    <ul>
+                        <li>Halo Infinite limited console</li>
+                        <li>Steelbook + artbook + figurine</li>
+                        <li>1TB Seagate expansion card</li>
+                    </ul>
+                    <p class="bundle-price">$1,349 <span>Save $210</span></p>
+                    <button class="primary-btn">Add bundle</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="accessories" class="accessories">
+            <header>
+                <div>
+                    <p class="eyebrow">Accessories</p>
+                    <h2>Dial in your setup</h2>
+                </div>
+                <button class="ghost-btn">View all</button>
+            </header>
+            <div class="accessory-list">
+                <article>
+                    <h3>Elite Controller Series 2</h3>
+                    <p>Custom profiles, swappable sticks, pro paddles.</p>
+                    <span>$179</span>
+                </article>
+                <article>
+                    <h3>SteelSeries Arctis Nova</h3>
+                    <p>Spatial audio with AI noise-cancel boom mic.</p>
+                    <span>$249</span>
+                </article>
+                <article>
+                    <h3>Razer Universal Quick Charging Stand</h3>
+                    <p>Charge in style with anodized aluminum cradle.</p>
+                    <span>$49</span>
+                </article>
+                <article>
+                    <h3>Logitech G Cloud Handheld</h3>
+                    <p>Stream your Game Pass library on the go.</p>
+                    <span>$349</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="highlight" aria-live="polite">
+            <div class="highlight-image">
+                <img id="highlight-image" src="" alt="Featured highlight">
+            </div>
+            <div class="highlight-content">
+                <p class="eyebrow">Spotlight</p>
+                <h2 id="highlight-title"></h2>
+                <p id="highlight-copy"></p>
+                <button class="pill-btn secondary" id="highlight-cta">Shop drop</button>
+            </div>
+        </section>
+
+        <section class="stats">
+            <article>
+                <p class="stat-value">32K+</p>
+                <p class="stat-label">Orders fulfilled</p>
+            </article>
+            <article>
+                <p class="stat-value">78</p>
+                <p class="stat-label">Cities with express</p>
+            </article>
+            <article>
+                <p class="stat-value">92%</p>
+                <p class="stat-label">Same-day pickup</p>
+            </article>
+            <article>
+                <p class="stat-value">4.96</p>
+                <p class="stat-label">Average review</p>
+            </article>
+        </section>
+
+        <section class="testimonials">
+            <header>
+                <p class="eyebrow">Player feedback</p>
+                <h2>Loved by competitive squads</h2>
+            </header>
+            <div class="testimonial-grid">
+                <article>
+                    <p>“Delivery landed under 36 hours. Calibration concierge dialed in Dolby Atmos for my living room.”</p>
+                    <div>
+                        <strong>Rina Singh</strong>
+                        <span>Esports caster</span>
+                    </div>
+                </article>
+                <article>
+                    <p>“Bundles come pre-installed. I hopped into Starfield minutes after unboxing.”</p>
+                    <div>
+                        <strong>Leo Martinez</strong>
+                        <span>XR content lead</span>
+                    </div>
+                </article>
+                <article>
+                    <p>“Their pro support helped me architect a dual setup for streaming + recording. Seamless.”</p>
+                    <div>
+                        <strong>Nora Berg</strong>
+                        <span>Partnered streamer</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <header>
+                <p class="eyebrow">Support center</p>
+                <h2>Answers before you even ask</h2>
+            </header>
+            <div class="accordion" id="faq-list">
+                <!-- FAQ injected via JS -->
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div>
+                <p class="eyebrow">Stay in the loop</p>
+                <h2>Get VIP launch alerts</h2>
+                <p>We drop limited runs every Friday at 10 AM PST. Members get 5-minute early access and bonus credits.</p>
+            </div>
+            <form id="newsletter-form">
+                <label for="email" class="sr-only">Email address</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+                <button class="primary-btn" type="submit">Get early access</button>
+                <p id="newsletter-feedback" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <p class="logo-title">Xbox Nexus</p>
+            <p>Premium gear curated for players chasing every frame.</p>
+        </div>
+        <div class="footer-links">
+            <a href="#">Shipping</a>
+            <a href="#">Warranty</a>
+            <a href="#">Trade-ins</a>
+            <a href="#">Gift cards</a>
+        </div>
+        <p class="footer-note">© 2025 Xbox Nexus — unofficial concept store.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+

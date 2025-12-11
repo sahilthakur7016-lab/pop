@@ -1,0 +1,149 @@
+John Doe
+
+Full Stack Developer (MERN + AI/RAG)
+📍 Example City
+📞 +1 555 123 4567
+📧 john.doe@example.com
+
+OBJECTIVE
+
+A highly enthusiastic Full Stack Developer with strong expertise in MERN Stack, REST APIs, and modern UI development, combined with practical experience in AI integrations and RAG (Retrieval-Augmented Generation) pipelines. Passionate about building scalable web applications, solving complex problems, and contributing to innovative teams with continuous learning and ownership.
+
+
+
+EXPERIENCE
+
+Frontend / Full Stack Development (1.5+ Years Experience)
+
+Core Responsibilities & Achievements
+
+Frontend Development
+• Developed responsive, high-performance UIs using React, JavaScript, Tailwind CSS
+• Built modular, reusable, and scalable components to ensure clean and maintainable code
+• Worked with React Hooks, custom hooks, context, and modern state management patterns
+• Optimized rendering performance which improved load time and user experience
+
+Backend Development
+• Built backend APIs using Node.js + Express with proper routing, middlewares & validation
+• Integrated authentication (JWT), role-based access control & secure API handling
+• Worked on database modeling, query optimization & server-side logic
+
+API Integration
+• Integrated third-party REST APIs for data fetching, payments, analytics, and admin features
+• Implemented error handling, async logic, and response formatting for consistent data flow
+
+Full-Stack Workflows
+• Connected frontend and backend using MERN best practices
+• Followed clean architecture & modular folder structures
+• Used Git & GitHub for version control and collaborative workflows
+
+Performance Optimization
+• Minimized bundle size and reduced unnecessary re-renders using memoization
+• Improved backend response time with optimized queries and caching strategies
+
+PROJECTS (Highly Detailed)
+
+🚀 RAG-Based AI Chatbot (Retrieval-Augmented Generation)
+
+Tech Stack: LangChain, Python/Node.js, Pinecone/FAISS, OpenAI, Next.js, Tailwind
+
+Highlights:
+• Built an end-to-end RAG pipeline for document-based question answering
+• Implemented text chunking, embeddings generation, and vector storage using Pinecone/FAISS
+• Developed a modern UI for chat interface supporting streaming responses
+• Achieved highly accurate retrieval and reduced hallucination compared to normal LLM responses
+• Designed APIs for query processing, context retrieval, and response generation
+• Ensured system stability and faster search using metadata filtering & optimized embedding flow
+
+🏆 IPL Dashboard (React + API Integration)
+
+Tech Stack: React, Chart.js/Recharts, RapidAPI/Custom APIs
+
+Highlights:
+• Created a dynamic IPL dashboard showing:
+  ✓ Match summary
+  ✓ Team performance
+  ✓ Player statistics
+  ✓ Winning percentage charts
+• Built interactive charts & visualizations for engaging user experience
+• Implemented search, filter, and team-wise match history tabs
+• Optimized data fetching through caching & controlled re-renders
+
+❓ Online Quiz Application
+
+Tech Stack: React, Tailwind, Local Storage, APIs
+
+Highlights:
+• Developed a quiz app with real-time timer, scoring logic, and validation system
+• Added question navigation, result summary, attempt tracking, and animations
+• Implemented responsive UI that works smoothly on desktop & mobile
+• Saved quiz progress using local storage to improve user flow
+
+📋 Project Pilot – Task Manager Application
+
+Tech Stack: React, Node.js (optional), Tailwind
+
+Highlights:
+• Users can add, update, delete, and manage tasks efficiently
+• Implemented priority levels, search, filters, and status tracking (To-do, Doing, Done)
+• Clean and minimal UI using reusable components
+• Managed global state efficiently using custom hooks/context
+
+EDUCATION
+
+B.Tech — Computer Science Engineering (2020–24)
+Example Institute of Science & Technology
+
+• Studied Data Structures, Operating Systems, DBMS, Computer Networks, and Web Development
+• Completed multiple real-world development projects during academic journey
+
+SKILLS (More Detailed & Polished)
+
+Technical Skills
+
+Frontend
+• React.js, JavaScript (ES6+), HTML5, CSS3
+• Tailwind CSS, Bootstrap
+• Redux, Context API, Custom Hooks
+• Responsive UI design, Component architecture
+
+Backend
+• Node.js, Express
+• REST API Design
+• Authentication (JWT, Cookies)
+• Error handling & validation (Joi / custom validator)
+
+Database
+• MongoDB
+• MySQL (Basics)
+• Mongoose ORM
+• Query optimization
+
+AI/ML & RAG
+• Retrieval-Augmented Generation (RAG)
+• LangChain framework
+• FAISS / Pinecone vector database
+• OpenAI embeddings
+• Prompt engineering
+• Document indexing & chunking strategies
+
+Tools
+• Git, GitHub
+• Postman
+• VS Code
+• Thunder Client
+• Figma (basic UI understanding)
+
+Deployment
+• Vercel
+• Netlify
+• Render
+• Basic Linux & DevOps concepts
+
+Soft Skills
+• Strong Problem-Solving Skills
+• Leadership & Team Management
+• Quick Learner
+• Communication
+• Ownership & Responsibility
+• Time Management

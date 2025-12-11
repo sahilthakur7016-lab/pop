@@ -1,0 +1,51 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+asyncpg==0.29.0
+# Note: psycopg2-binary is optional and only needed for synchronous Alembic operations
+# On Windows, if you encounter installation issues, you can skip it since we use asyncpg
+# If needed, install PostgreSQL client libraries first or use Docker
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# Vector DB
+qdrant-client>=1.7.1
+
+# Object Storage
+boto3==1.29.7
+
+# AI/LLM
+openai==1.12.0
+tiktoken==0.5.2
+httpx==0.27.0  # Required by OpenAI client (0.28.0+ removed proxies support)
+
+# Document Processing
+pypdf2==3.0.1
+python-docx==1.1.0
+python-pptx==0.6.23
+# unstructured==0.11.6  # Commented out - may have Python 3.13 compatibility issues
+
+# Background Workers
+celery==5.3.4
+redis==5.0.1
+
+# Utilities
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dateutil==2.8.2
+email-validator>=2.0.0  # Required for pydantic email validation
+
+# Security & Rate Limiting
+slowapi==0.1.9
+
+# Logging
+structlog==23.2.0
+

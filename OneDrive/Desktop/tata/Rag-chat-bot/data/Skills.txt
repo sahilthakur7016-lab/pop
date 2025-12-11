@@ -1,0 +1,75 @@
+TECHNICAL SKILLS & EXPERTISE
+
+FRONTEND DEVELOPMENT
+Expert Level:
+- React.js - 5 years experience, built 20+ production applications
+- Next.js - Advanced SSR, SSG, and API routes
+- TypeScript - Strong typing, interfaces, generics
+- HTML5/CSS3 - Semantic markup, responsive design
+- Tailwind CSS - Utility-first CSS framework
+
+Proficient:
+- Vue.js - Built 3 production applications
+- Redux/Context API - State management
+- Webpack, Vite - Build tools and bundlers
+- Jest, React Testing Library - Unit and integration testing
+
+BACKEND DEVELOPMENT
+Expert Level:
+- Node.js - 5 years, built RESTful and GraphQL APIs
+- Express.js - Middleware, routing, error handling
+- Python - Django, Flask, FastAPI frameworks
+- RESTful API Design - Best practices, versioning, documentation
+
+Proficient:
+- GraphQL - Schema design, resolvers, Apollo Server
+- Microservices Architecture - Service communication, API gateway
+- Serverless - AWS Lambda, serverless functions
+- WebSockets - Real-time communication
+
+DATABASES & DATA MANAGEMENT
+Expert Level:
+- PostgreSQL - Complex queries, indexing, optimization
+- MongoDB - Schema design, aggregation pipelines
+- Redis - Caching, session management, pub/sub
+
+Proficient:
+- MySQL - Relational database design
+- Elasticsearch - Full-text search, log analysis
+- Database Design - Normalization, relationships, migrations
+
+CLOUD & DEVOPS
+Expert Level:
+- AWS - EC2, S3, Lambda, RDS, CloudFront, IAM
+- Docker - Containerization, multi-stage builds
+- CI/CD - GitHub Actions, Jenkins, GitLab CI
+
+Proficient:
+- Kubernetes - Container orchestration, deployments
+- Terraform - Infrastructure as code
+- Monitoring - CloudWatch, Datadog, Sentry
+- Linux - System administration, shell scripting
+
+TOOLS & TECHNOLOGIES
+- Git/GitHub - Version control, branching strategies
+- Postman - API testing and documentation
+- VS Code - Development environment
+- Jira, Trello - Project management
+- Figma - UI/UX design collaboration
+
+SOFT SKILLS
+- Leadership - Led teams of 3-5 developers
+- Communication - Technical documentation, presentations
+- Problem Solving - Debugging complex issues
+- Agile/Scrum - Sprint planning, retrospectives
+- Mentoring - Trained junior developers
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect (2022)
+- MongoDB Certified Developer (2021)
+- React Advanced Patterns (Udemy, 2020)
+
+LANGUAGES
+- English - Native
+- Spanish - Conversational
+
